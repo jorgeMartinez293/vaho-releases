@@ -3,19 +3,27 @@
     <channel>
         <title>vaho</title>
         <item>
+            <title>2.5.8</title>
+            <pubDate>Tue, 29 Dec 2026 21:14:03 +0100</pubDate>
+            <sparkle:version>110</sparkle:version>
+            <sparkle:shortVersionString>2.5.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho-2.5.8.zip" length="12338506" type="application/octet-stream" sparkle:edSignature="GXfdg7EgSKlz56K8yDMB+qAps+0XYXRVXHKjiUaig1VqCU3YQsDRcqdbJI+gh6buY7GB2/9HIMihTGGvE3HNCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho110-109.delta" sparkle:deltaFrom="109" length="2601182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5YXRlng1IWVNhROgRV/7YlSsUt6LYUCKR/eHyUTCpfA3hlVwg43eVlyW3tJPd3f9YlyRcMsw2kp9aZf24IE4Dg=="/>
+                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho110-108.delta" sparkle:deltaFrom="108" length="2783198" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yHlEjL9VY9oedT0P96Vbpl31h+ld/fuhPBOYM0t6kk+lkBLDmCiFrQhGBScbbXi4DYB/HEf3elqk4o1/++wQCA=="/>
+                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho110-107.delta" sparkle:deltaFrom="107" length="2794890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="twscpP9gtBJiWbAMnLBjK46gMV3fGWJLgk3t/jVSPTPbbcT02+zypfkm21O4EgH1Mz/gTZQQOpaBJnW9UCSICg=="/>
+                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho110-106.delta" sparkle:deltaFrom="106" length="2867462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QJNr8g9eq0KVpbJ1qSsQ6z/NDCmK+eg5o5uplklC6tJPxITamoQ02eKqOiGnf1mQe8smIEKzaXCgFBROYzC/Cg=="/>
+                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho110-105.delta" sparkle:deltaFrom="105" length="2868254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8bqnJGICz8Sp10/Y56ggiJlVmmEnU2BY67X3MBW7QAVCwyjJ6c3wymEuPP53YQBCEpdLdBod0z+7KHuRm0yXBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.5.7</title>
             <pubDate>Tue, 29 Dec 2026 00:56:54 +0100</pubDate>
             <sparkle:version>109</sparkle:version>
             <sparkle:shortVersionString>2.5.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho-2.5.7.zip" length="11796545" type="application/octet-stream" sparkle:edSignature="h+l1RTdigB4aGTzGJLLOnLxrkyFyZ4dRdHrZNSjjt1Ml9DYF6v0CqRqBvY7nVfqvh7r12xSi9og8g0YYa0uXCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho109-108.delta" sparkle:deltaFrom="108" length="1303310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rlIJOxzkJRXk7Tcf+rtel49mTtrlSxKkCoMG9h24biMVuuGwZ7PdMf9ijxmBwapuTj62fUwC+eTW7ODie5vXBQ=="/>
-                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho109-107.delta" sparkle:deltaFrom="107" length="1310222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ETkabe0+P8y+4QhUUM5GfftjDUH1bFMmWj+DYu9DQsKksBagg2wMYn9iqHNV4U2TBOe0Uf/jl++nJrNMKU55BQ=="/>
-                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho109-106.delta" sparkle:deltaFrom="106" length="1437398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VyL2lVOoLkbJ9gAyUVmSWWcGGvZHlXcKVSydQHttHSd0k+iyVmsOPx5jkQLc36fweYC49fXfKd1rROXsx9QqDA=="/>
-                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho109-105.delta" sparkle:deltaFrom="105" length="1436946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RbRmkEHu79LL3XwFCkdLRHUbQCxj7D3RUqSnWCLy7XBabGmmKik7hODqh7pReiTX5VNSVQn5RGtLM12XQWB3CQ=="/>
-                <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho109-104.delta" sparkle:deltaFrom="104" length="1464074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="weIa7BZGyYyZTElNIuPUKt/u3smAyopuA3p5QfbeMhxAIEeKcFmOqTp7rnqssYEkC560D5GY6Tl7RmEqmf8eDg=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>2.5.6</title>
@@ -32,14 +40,6 @@
             <sparkle:shortVersionString>2.5.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho-2.5.5.zip" length="11666643" type="application/octet-stream" sparkle:edSignature="bYRoaKluSGQayVECqVjMt9b/7pLSCARmtvUxQyic+2Pn0TMfkMBcIelvQlkT3DhkhCXM9Y/xFSgyLlNKf/YsBw=="/>
-        </item>
-        <item>
-            <title>2.5.4</title>
-            <pubDate>Tue, 24 Nov 2026 10:11:45 +0100</pubDate>
-            <sparkle:version>106</sparkle:version>
-            <sparkle:shortVersionString>2.5.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/jorgeMartinez293/vaho-releases/releases/latest/download/vaho-2.5.4.zip" length="11662543" type="application/octet-stream" sparkle:edSignature="XVDHMoAhPhR/wFdbtS1tX6tgiSyLsExu4vRH4458mEC3+RI6s2n2NbhKKJWqZsBLcHHHnPD75/rJpavY/vaYBg=="/>
         </item>
         <item>
             <title>1.5</title>
